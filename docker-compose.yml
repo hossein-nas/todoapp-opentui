@@ -1,0 +1,16 @@
+services:
+  openauth:
+    build:
+      context: .
+      dockerfile: apps/auth/Dockerfile
+    ports:
+      - "3002:3002"
+    volumes:
+      - openauth-data:/data
+    environment:
+      - PORT=3002
+      - OPENAUTH_PERSIST=/data/persist.json
+    restart: unless-stopped
+
+volumes:
+  openauth-data:

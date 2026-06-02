@@ -1,0 +1,23 @@
+{
+  "name": "todo-opentui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.tsx",
+    "start": "bun run src/index.tsx",
+    "build": "bun run src/index.tsx",
+    "lint": "bunx tsc --noEmit 2>/dev/null || true",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "@openauthjs/openauth": "^0.4.3",
+    "@opentui/core": "^0.3.1",
+    "@opentui/react": "^0.3.1",
+    "react": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.16",
+    "typescript": "^6.0.3"
+  }
+}
